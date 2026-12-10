@@ -1,0 +1,30 @@
+# STM32 build outputs
+**/Debug/
+**/Release/
+*.o
+*.d
+*.elf
+*.map
+*.list
+*.su
+*.bin
+*.hex
+
+# IDE workspace
+.metadata/
+.vscode/
+*.launch
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Credentials
+.env
+*.key
+*.pem
+*.p12
+
+# Local release staging
+/release_assets/
