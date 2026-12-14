@@ -25,6 +25,8 @@ Firmware repository for the Flashing Tool project.
 - Start address: 0x08004000
 - Flash allocation: 112 KB
 - Provides LED-based runtime indication.
+- The Phase 8B.2 development branch adds the read-only UART responder.
+  [Build and review evidence](docs/PHASE_8B2.md)
 
 ## Programming Sequence
 
