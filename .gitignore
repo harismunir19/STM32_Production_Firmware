@@ -30,3 +30,7 @@
 /release_assets/
 
 /release_verification/
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
